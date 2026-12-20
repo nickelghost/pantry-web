@@ -1,0 +1,13 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    # Security updates only (no routine version-bump PRs), matching the previous behaviour.
+    open-pull-requests-limit: 0
+    ignore:
+      # Major upgrades are breaking by definition (e.g. SvelteKit 2 -> 3) and must be done by hand.
+      # Note: this also suppresses security fixes that are only available in a new major.
+      - dependency-name: '*'
+        update-types: ['version-update:semver-major']

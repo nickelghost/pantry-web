@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Item } from '$lib/entities/Item';
+	import type { Item } from '#lib/entities/Item.ts';
 	import ItemCard from './ItemCard.svelte';
 
 	export let items: Item[] | undefined = [];

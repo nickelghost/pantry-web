@@ -1,4 +1,4 @@
-import firebaseApp from '$lib/firebase/firebaseApp';
+import firebaseApp from '#lib/firebase/firebaseApp.ts';
 import { getAuth, getIdToken } from 'firebase/auth';
 
 const getAccessToken = async (): Promise<string> => {

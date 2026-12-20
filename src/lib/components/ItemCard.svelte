@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Item } from '$lib/entities/Item';
+	import type { Item } from '#lib/entities/Item.ts';
 	import { createEventDispatcher } from 'svelte';
 	import DeleteItemButton from './DeleteItemButton.svelte';
 	import EditItemButton from './EditItemButton.svelte';

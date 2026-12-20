@@ -1,4 +1,4 @@
-import type { Handle } from '@sveltejs/kit';
+import type { Handle } from '@sveltejs/kit/hooks';
 import { createHash } from 'crypto';
 import { minify } from 'html-minifier-terser';
 

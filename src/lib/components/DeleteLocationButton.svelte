@@ -1,6 +1,6 @@
 <script lang="ts">
-	import LocationsRepo from '$lib/api/LocationsRepo';
-	import type { Location } from '$lib/entities/Location';
+	import LocationsRepo from '#lib/api/LocationsRepo.ts';
+	import type { Location } from '#lib/entities/Location.ts';
 	import { createEventDispatcher } from 'svelte';
 	import IconButton from './IconButton.svelte';
 

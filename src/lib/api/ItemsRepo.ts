@@ -1,6 +1,6 @@
-import { API_URL } from '$env/static/public';
-import { type Item } from '$lib/entities/Item';
-import type { ItemFormFields } from '$lib/entities/ItemFormFields';
+import { API_URL } from '$app/env/public';
+import { type Item } from '#lib/entities/Item.ts';
+import type { ItemFormFields } from '#lib/entities/ItemFormFields.ts';
 import getAccessToken from './getAccessToken';
 
 export type RepoItem = Omit<Item, 'boughtAt' | 'openedAt' | 'expiresAt'> & {

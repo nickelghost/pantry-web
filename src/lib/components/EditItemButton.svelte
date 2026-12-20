@@ -1,7 +1,7 @@
 <script lang="ts">
-	import ItemsRepo from '$lib/api/ItemsRepo';
-	import type { Item } from '$lib/entities/Item';
-	import type { ItemFormFields } from '$lib/entities/ItemFormFields';
+	import ItemsRepo from '#lib/api/ItemsRepo.ts';
+	import type { Item } from '#lib/entities/Item.ts';
+	import type { ItemFormFields } from '#lib/entities/ItemFormFields.ts';
 	import { createEventDispatcher, getContext } from 'svelte';
 	import type { Context } from 'svelte-simple-modal';
 	import IconButton from './IconButton.svelte';

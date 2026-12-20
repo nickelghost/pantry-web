@@ -1,4 +1,4 @@
-import { FIREBASE_API_KEY, FIREBASE_AUTH_DOMAIN, FIREBASE_PROJECT_ID } from '$env/static/public';
+import { FIREBASE_API_KEY, FIREBASE_AUTH_DOMAIN, FIREBASE_PROJECT_ID } from '$app/env/public';
 import { getApps, initializeApp } from 'firebase/app';
 
 const firebaseApp = !getApps().length

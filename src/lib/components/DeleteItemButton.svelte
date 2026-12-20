@@ -1,6 +1,6 @@
 <script lang="ts">
-	import ItemsRepo from '$lib/api/ItemsRepo';
-	import type { Item } from '$lib/entities/Item';
+	import ItemsRepo from '#lib/api/ItemsRepo.ts';
+	import type { Item } from '#lib/entities/Item.ts';
 	import { createEventDispatcher } from 'svelte';
 	import IconButton from './IconButton.svelte';
 

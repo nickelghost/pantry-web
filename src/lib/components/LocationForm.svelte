@@ -1,9 +1,9 @@
 <script lang="ts">
-	import type { Location } from '$lib/entities/Location';
+	import type { Location } from '#lib/entities/Location.ts';
 	import {
 		LocationFormFieldsSchema,
 		type LocationFormFields
-	} from '$lib/entities/LocationFormFields';
+	} from '#lib/entities/LocationFormFields.ts';
 	import type { ZodFormattedError } from 'zod';
 	import Button from './Button.svelte';
 	import Form from './Form.svelte';

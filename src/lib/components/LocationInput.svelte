@@ -1,5 +1,5 @@
 <script lang="ts">
-	import LocationsRepo from '$lib/api/LocationsRepo';
+	import LocationsRepo from '#lib/api/LocationsRepo.ts';
 	import { createQuery } from '@tanstack/svelte-query';
 
 	export let value: string | null = null;

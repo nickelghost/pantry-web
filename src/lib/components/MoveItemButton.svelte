@@ -1,7 +1,7 @@
 <script lang="ts">
-	import ItemsRepo from '$lib/api/ItemsRepo';
-	import LocationsRepo from '$lib/api/LocationsRepo';
-	import type { Item } from '$lib/entities/Item';
+	import ItemsRepo from '#lib/api/ItemsRepo.ts';
+	import LocationsRepo from '#lib/api/LocationsRepo.ts';
+	import type { Item } from '#lib/entities/Item.ts';
 	import { createQuery } from '@tanstack/svelte-query';
 	import { createEventDispatcher } from 'svelte';
 	import IconButton from './IconButton.svelte';

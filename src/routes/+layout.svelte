@@ -1,9 +1,9 @@
 <script lang="ts">
-	import Button from '$lib/components/Button.svelte';
-	import Header from '$lib/components/Header.svelte';
-	import Input from '$lib/components/Input.svelte';
-	import LoadingIndicator from '$lib/components/LoadingIndicator.svelte';
-	import firebaseApp from '$lib/firebase/firebaseApp';
+	import Button from '#lib/components/Button.svelte';
+	import Header from '#lib/components/Header.svelte';
+	import Input from '#lib/components/Input.svelte';
+	import LoadingIndicator from '#lib/components/LoadingIndicator.svelte';
+	import firebaseApp from '#lib/firebase/firebaseApp.ts';
 	import { QueryClient, QueryClientProvider } from '@tanstack/svelte-query';
 	import {
 		GoogleAuthProvider,

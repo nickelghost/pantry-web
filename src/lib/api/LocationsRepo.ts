@@ -1,6 +1,6 @@
-import { API_URL } from '$env/static/public';
-import { type Item } from '$lib/entities/Item';
-import { type Location } from '$lib/entities/Location';
+import { API_URL } from '$app/env/public';
+import { type Item } from '#lib/entities/Item.ts';
+import { type Location } from '#lib/entities/Location.ts';
 import ItemsRepo, { type RepoItem } from './ItemsRepo';
 import getAccessToken from './getAccessToken';
 

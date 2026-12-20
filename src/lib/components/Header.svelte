@@ -1,5 +1,5 @@
 <script lang="ts">
-	import firebaseApp from '$lib/firebase/firebaseApp';
+	import firebaseApp from '#lib/firebase/firebaseApp.ts';
 	import { getAuth, signOut } from 'firebase/auth';
 	import Button from './Button.svelte';
 </script>

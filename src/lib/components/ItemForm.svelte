@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { Item } from '$lib/entities/Item';
-	import { ItemFormFieldsSchema, type ItemFormFields } from '$lib/entities/ItemFormFields';
+	import type { Item } from '#lib/entities/Item.ts';
+	import { ItemFormFieldsSchema, type ItemFormFields } from '#lib/entities/ItemFormFields.ts';
 	import type { ZodFormattedError } from 'zod';
 	import Button from './Button.svelte';
 	import Form from './Form.svelte';

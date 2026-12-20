@@ -1,7 +1,7 @@
 <script lang="ts">
-	import LocationsRepo from '$lib/api/LocationsRepo';
-	import type { Location } from '$lib/entities/Location';
-	import type { LocationFormFields } from '$lib/entities/LocationFormFields';
+	import LocationsRepo from '#lib/api/LocationsRepo.ts';
+	import type { Location } from '#lib/entities/Location.ts';
+	import type { LocationFormFields } from '#lib/entities/LocationFormFields.ts';
 	import { createEventDispatcher, getContext } from 'svelte';
 	import type { Context } from 'svelte-simple-modal';
 	import IconButton from './IconButton.svelte';

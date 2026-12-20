@@ -1,12 +1,12 @@
 <script lang="ts">
-	import LocationsRepo from '$lib/api/LocationsRepo';
-	import ButtonGroup from '$lib/components/ButtonGroup.svelte';
-	import CreateItemButton from '$lib/components/CreateItemButton.svelte';
-	import CreateLocationButton from '$lib/components/CreateLocationButton.svelte';
-	import ItemsList from '$lib/components/ItemsList.svelte';
-	import LoadingIndicator from '$lib/components/LoadingIndicator.svelte';
-	import LocationSection from '$lib/components/LocationSection.svelte';
-	import Section from '$lib/components/Section.svelte';
+	import LocationsRepo from '#lib/api/LocationsRepo.ts';
+	import ButtonGroup from '#lib/components/ButtonGroup.svelte';
+	import CreateItemButton from '#lib/components/CreateItemButton.svelte';
+	import CreateLocationButton from '#lib/components/CreateLocationButton.svelte';
+	import ItemsList from '#lib/components/ItemsList.svelte';
+	import LoadingIndicator from '#lib/components/LoadingIndicator.svelte';
+	import LocationSection from '#lib/components/LocationSection.svelte';
+	import Section from '#lib/components/Section.svelte';
 	import { createQuery } from '@tanstack/svelte-query';
 
 	let selectedTags: string[] = [];
